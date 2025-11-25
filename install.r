@@ -1,0 +1,5 @@
+install.packages("bit64", repos="https://cloud.r-project.org")
+install.packages("r2r", repos="https://cloud.r-project.org")
+install.packages("readr", repos="https://cloud.r-project.org")
+install.packages("rlist", repos="https://cloud.r-project.org")
+install.packages("stringr", repos="https://cloud.r-project.org")
